@@ -1,0 +1,444 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tharaa — Business Funding & Finance Platform</title>
+  <meta name="description" content="Tharaa matches your business with loans, grants, equity, and savings from hundreds of providers — in minutes, not months.">
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js" defer></script>
+</head>
+<body>
+
+<nav class="navbar" id="navbar">
+  <div class="container">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo">
+        <div class="nav-logo-icon">ث</div>
+        Tharaa
+      </a>
+      <ul class="nav-links">
+        <li><a href="index.html" class="active">Home</a></li>
+        <li><a href="business-loans.html">Business Loans</a></li>
+        <li><a href="grants.html">Grants</a></li>
+        <li><a href="equity.html">Equity Finance</a></li>
+        <li><a href="savings.html">Save & Compare</a></li>
+        <li><a href="about.html">About</a></li>
+      </ul>
+      <div class="nav-actions">
+        <a href="#" class="nav-signin">Sign in</a>
+        <a href="register.html" class="btn btn-primary btn-sm">Get started</a>
+      </div>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+    <div class="mobile-menu" id="mobile-menu">
+      <a href="index.html">Home</a>
+      <a href="business-loans.html">Business Loans</a>
+      <a href="grants.html">Grants</a>
+      <a href="equity.html">Equity Finance</a>
+      <a href="savings.html">Save & Compare</a>
+      <a href="about.html">About</a>
+      <a href="register.html" style="color:#C9A84C;border-bottom:none;font-weight:700;">Get started →</a>
+    </div>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="container">
+    <div class="grid-2" style="gap:64px;">
+      <div class="hero-content">
+        <span class="hero-badge">
+          <i data-lucide="sparkles" class="icon"></i>
+          The smarter way to fund your business
+        </span>
+        <h1>Your business deserves better finance</h1>
+        <p class="lead">Tharaa matches your business with loans, grants, equity, and savings products from hundreds of providers — in minutes, not months.</p>
+        <div class="hero-actions">
+          <a href="register.html" class="btn btn-gold btn-lg">
+            Get started free
+            <i data-lucide="arrow-right" class="icon icon-arrow"></i>
+          </a>
+          <a href="business-loans.html" class="btn btn-outline-white btn-lg">Explore funding</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat-item">
+            <div class="stat-num">£1.5B+</div>
+            <div class="stat-label">Funding completed</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-num">300k+</div>
+            <div class="stat-label">Businesses served</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-num">£80M+</div>
+            <div class="stat-label">Savings unlocked</div>
+          </div>
+        </div>
+      </div>
+      <div>
+        <div class="form-card">
+          <h3>What's your funding goal?</h3>
+          <div class="form-group">
+            <label>How much funding do you need?</label>
+            <input type="number" placeholder="£ Amount" min="1000">
+          </div>
+          <div class="form-group">
+            <label>Annual revenue</label>
+            <input type="number" placeholder="£ Annual turnover">
+          </div>
+          <div class="form-group">
+            <label>Business age</label>
+            <select>
+              <option value="">Select...</option>
+              <option>Under 1 year</option>
+              <option>1–2 years</option>
+              <option>2–5 years</option>
+              <option>5+ years</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label>Funding purpose</label>
+            <select>
+              <option value="">Select...</option>
+              <option>Business expansion</option>
+              <option>Cash flow</option>
+              <option>Equipment purchase</option>
+              <option>Property</option>
+              <option>Startup capital</option>
+            </select>
+          </div>
+          <a href="register.html" class="btn btn-primary btn-lg btn-full">
+            View my funding options
+            <i data-lucide="arrow-right" class="icon icon-arrow"></i>
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FUNDING TYPES -->
+<section class="section">
+  <div class="container">
+    <div class="text-center mb-56 reveal">
+      <p class="feature-tag">What we offer</p>
+      <h2>All the funding you need, in one place</h2>
+      <p class="lead mt-16" style="max-width:540px;margin-left:auto;margin-right:auto;">From loans to grants to equity — Tharaa surfaces the best-fit options for your business, ranked by eligibility and value.</p>
+    </div>
+    <div class="grid-4">
+      <div class="funding-card loans reveal reveal-delay-1">
+        <div class="funding-icon"><i data-lucide="banknote" class="icon-lg"></i></div>
+        <h3>Business Loans</h3>
+        <p>Compare secured and unsecured loans from mainstream banks and alternative lenders. Fast decisions, competitive rates.</p>
+        <a href="business-loans.html" class="btn btn-outline btn-sm mt-16 btn-full">Explore loans</a>
+      </div>
+      <div class="funding-card grants reveal reveal-delay-2">
+        <div class="funding-icon"><i data-lucide="award" class="icon-lg"></i></div>
+        <h3>Business Grants</h3>
+        <p>Access thousands of grant opportunities including government schemes, innovation awards, and regional funds.</p>
+        <a href="grants.html" class="btn btn-outline btn-sm mt-16 btn-full">Find grants</a>
+      </div>
+      <div class="funding-card equity reveal reveal-delay-3">
+        <div class="funding-icon"><i data-lucide="trending-up" class="icon-lg"></i></div>
+        <h3>Equity Finance</h3>
+        <p>Connect with angel investors, venture capital, and crowdfunding platforms ready to back ambitious businesses.</p>
+        <a href="equity.html" class="btn btn-outline btn-sm mt-16 btn-full">Raise equity</a>
+      </div>
+      <div class="funding-card savings reveal reveal-delay-4">
+        <div class="funding-icon"><i data-lucide="piggy-bank" class="icon-lg"></i></div>
+        <h3>Save & Compare</h3>
+        <p>Cut costs on insurance, banking, credit cards, and energy. Our comparison tools find the best deals automatically.</p>
+        <a href="savings.html" class="btn btn-outline btn-sm mt-16 btn-full">Start saving</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- STATS BANNER -->
+<div class="stats-banner">
+  <div class="container">
+    <div class="stats-grid">
+      <div class="reveal reveal-delay-1">
+        <div class="num">300,000+</div>
+        <div class="lbl">Businesses supported globally</div>
+      </div>
+      <div class="reveal reveal-delay-2">
+        <div class="num">£1.5 Billion</div>
+        <div class="lbl">In funding arranged</div>
+      </div>
+      <div class="reveal reveal-delay-3">
+        <div class="num">£80 Million+</div>
+        <div class="lbl">Saved for our customers</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- VIRTUAL CFO -->
+<section class="section">
+  <div class="container">
+    <div class="grid-2">
+      <div class="feature-img dark reveal-left">
+        <span class="brand-mark">ث</span>
+      </div>
+      <div class="reveal-right">
+        <span class="feature-tag">Your virtual CFO</span>
+        <h2>All your financial matches, in one platform</h2>
+        <p style="margin-bottom:16px;">Tharaa acts like a CFO for your business, proactively matching you to the right products at the right time — without the six-figure salary.</p>
+        <ul class="feature-list">
+          <li>Get matched with funding options based on your real financial data</li>
+          <li>Compare rates from 200+ lenders, investors, and grant bodies</li>
+          <li>Track applications and manage everything from one dashboard</li>
+          <li>Receive alerts when new grants or loans open that match your profile</li>
+        </ul>
+        <a href="register.html" class="btn btn-primary mt-32">
+          Get started free
+          <i data-lucide="arrow-right" class="icon icon-arrow"></i>
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- HOW IT WORKS -->
+<section class="section bg-light">
+  <div class="container">
+    <div class="text-center mb-56 reveal">
+      <p class="feature-tag">How it works</p>
+      <h2>From sign-up to funded in four steps</h2>
+    </div>
+    <div class="steps">
+      <div class="step reveal reveal-delay-1">
+        <div class="step-icon"><i data-lucide="user-plus" class="icon-md"></i></div>
+        <h4>Create your profile</h4>
+        <p>Tell us about your business in minutes. Connect your accounting software for richer matches.</p>
+      </div>
+      <div class="step reveal reveal-delay-2">
+        <div class="step-icon"><i data-lucide="target" class="icon-md"></i></div>
+        <h4>Get matched</h4>
+        <p>Our algorithm surfaces the most relevant loans, grants, and savings for your specific situation.</p>
+      </div>
+      <div class="step reveal reveal-delay-3">
+        <div class="step-icon"><i data-lucide="file-check" class="icon-md"></i></div>
+        <h4>Apply with ease</h4>
+        <p>Apply to multiple products simultaneously using a single smart application. No repetitive forms.</p>
+      </div>
+      <div class="step reveal reveal-delay-4">
+        <div class="step-icon"><i data-lucide="circle-check-big" class="icon-md"></i></div>
+        <h4>Get funded</h4>
+        <p>Track progress in real time. Our expert team supports you from application to funds in your account.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="section testimonials-bg">
+  <div class="container">
+    <div class="text-center mb-56 reveal">
+      <p class="feature-tag">Customer stories</p>
+      <h2>Trusted by thousands of businesses</h2>
+    </div>
+    <div class="grid-3">
+      <div class="review-card reveal reveal-delay-1">
+        <div class="review-stars">
+          <i data-lucide="star" class="icon"></i>
+          <i data-lucide="star" class="icon"></i>
+          <i data-lucide="star" class="icon"></i>
+          <i data-lucide="star" class="icon"></i>
+          <i data-lucide="star" class="icon"></i>
+        </div>
+        <p class="review-text">"Tharaa matched us with a grant we had no idea existed. Within three weeks we had £45,000 in our account. Incredibly easy to use and the team were brilliant."</p>
+        <div class="reviewer">
+          <div class="reviewer-avatar">EK</div>
+          <div>
+            <div class="reviewer-name">Eimee K.</div>
+            <div class="reviewer-date">May 2026</div>
+          </div>
+        </div>
+      </div>
+      <div class="review-card reveal reveal-delay-2">
+        <div class="review-stars">
+          <i data-lucide="star" class="icon"></i>
+          <i data-lucide="star" class="icon"></i>
+          <i data-lucide="star" class="icon"></i>
+          <i data-lucide="star" class="icon"></i>
+          <i data-lucide="star" class="icon"></i>
+        </div>
+        <p class="review-text">"Rather than spending countless hours approaching lenders individually, Tharaa handled everything. Our advisor was responsive and guided us through every step."</p>
+        <div class="reviewer">
+          <div class="reviewer-avatar">JC</div>
+          <div>
+            <div class="reviewer-name">Joe C.</div>
+            <div class="reviewer-date">May 2026</div>
+          </div>
+        </div>
+      </div>
+      <div class="review-card reveal reveal-delay-3">
+        <div class="review-stars">
+          <i data-lucide="star" class="icon"></i>
+          <i data-lucide="star" class="icon"></i>
+          <i data-lucide="star" class="icon"></i>
+          <i data-lucide="star" class="icon"></i>
+          <i data-lucide="star" class="icon"></i>
+        </div>
+        <p class="review-text">"As an accountant, Tharaa has made it so easy to help my clients access funding. The team goes above and beyond to get agreements over the line."</p>
+        <div class="reviewer">
+          <div class="reviewer-avatar">VB</div>
+          <div>
+            <div class="reviewer-name">V. Boddice, FCCA</div>
+            <div class="reviewer-date">April 2026</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOR ADVISORS -->
+<section class="section">
+  <div class="container">
+    <div class="grid-2">
+      <div class="reveal-left">
+        <span class="feature-tag">For advisors & accountants</span>
+        <h2>Grow your practice with Tharaa</h2>
+        <p>Offer funding and savings services to your clients without extra headcount. Tharaa gives you a white-label portal, dedicated support, and commission on successful placements.</p>
+        <ul class="feature-list" style="margin-top:20px;">
+          <li>Branded client portal — looks and feels like your own</li>
+          <li>Access to the full funding market, not just one bank</li>
+          <li>Earn referral fees when clients are funded</li>
+          <li>Ongoing deal management — we chase so you don't have to</li>
+        </ul>
+        <a href="about.html#advisors" class="btn btn-primary mt-32">
+          Partner with Tharaa
+          <i data-lucide="arrow-right" class="icon icon-arrow"></i>
+        </a>
+      </div>
+      <div class="feature-img gold reveal-right">
+        <i data-lucide="handshake" class="icon-xl"></i>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA BAND -->
+<div class="cta-band">
+  <div class="container reveal">
+    <p class="feature-tag">Join Tharaa today</p>
+    <h2>Ready to grow your business?</h2>
+    <p>Join 300,000+ businesses already using Tharaa. It's free to get started.</p>
+    <a href="register.html" class="btn btn-gold btn-lg">
+      Get started for free
+      <i data-lucide="arrow-right" class="icon icon-arrow"></i>
+    </a>
+  </div>
+</div>
+
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="nav-logo">
+          <div class="nav-logo-icon" style="width:28px;height:28px;font-size:0.85rem;">ث</div>
+          Tharaa
+        </a>
+        <p style="margin-top:12px;">Tharaa connects businesses with funding, savings, and financial tools — all in one platform. We act as a credit broker, not a lender.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Funding</h4>
+        <ul>
+          <li><a href="business-loans.html">Business Loans</a></li>
+          <li><a href="grants.html">Business Grants</a></li>
+          <li><a href="equity.html">Equity Finance</a></li>
+          <li><a href="business-loans.html#working">Working Capital</a></li>
+          <li><a href="business-loans.html#startup">Startup Loans</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Save & Compare</h4>
+        <ul>
+          <li><a href="savings.html">Business Insurance</a></li>
+          <li><a href="savings.html">Bank Accounts</a></li>
+          <li><a href="savings.html">Credit Cards</a></li>
+          <li><a href="savings.html">Energy Bills</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Company</h4>
+        <ul>
+          <li><a href="about.html">About Tharaa</a></li>
+          <li><a href="about.html#careers">Careers</a></li>
+          <li><a href="about.html#contact">Contact Us</a></li>
+          <li><a href="privacy.html">Privacy Policy</a></li>
+          <li><a href="privacy.html#terms">Terms & Conditions</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-legal">
+      Tharaa Limited acts as a credit broker, not a lender. We introduce applicants to a panel of lenders, equity funds, and grant agencies. We may receive commission from finance providers upon successful placement. All finance is subject to status and eligibility. Applicants must be 18 or over.
+    </div>
+    <div class="footer-bottom">
+      <span>© Tharaa 2026. All rights reserved.</span>
+      <span class="fca">FCA Authorised Credit Broker</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+document.addEventListener('DOMContentLoaded', () => {
+  if (typeof lucide !== 'undefined') lucide.createIcons();
+
+  const hamburger = document.getElementById('hamburger');
+  const mobileMenu = document.getElementById('mobile-menu');
+  if (hamburger && mobileMenu) {
+    hamburger.addEventListener('click', () => {
+      hamburger.classList.toggle('open');
+      mobileMenu.classList.toggle('open');
+    });
+  }
+
+  const navbar = document.getElementById('navbar');
+  if (navbar) {
+    window.addEventListener('scroll', () => {
+      navbar.classList.toggle('scrolled', window.scrollY > 20);
+    }, { passive: true });
+  }
+
+  document.querySelectorAll('.accordion-header').forEach(h => {
+    h.addEventListener('click', () => {
+      const body = h.nextElementSibling;
+      const isOpen = body.classList.contains('open');
+      document.querySelectorAll('.accordion-body.open').forEach(b => {
+        b.classList.remove('open');
+        b.previousElementSibling.classList.remove('open');
+      });
+      if (!isOpen) {
+        body.classList.add('open');
+        h.classList.add('open');
+      }
+    });
+  });
+
+  const prefersReduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if (!prefersReduced) {
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(e => {
+        if (e.isIntersecting) {
+          e.target.classList.add('visible');
+          observer.unobserve(e.target);
+        }
+      });
+    }, { threshold: 0.1, rootMargin: '0px 0px -40px 0px' });
+    document.querySelectorAll('.reveal, .reveal-left, .reveal-right, .reveal-scale').forEach(el => observer.observe(el));
+  } else {
+    document.querySelectorAll('.reveal, .reveal-left, .reveal-right, .reveal-scale').forEach(el => el.classList.add('visible'));
+  }
+});
+</script>
+</body>
+</html>

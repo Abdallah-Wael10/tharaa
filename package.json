@@ -1,0 +1,10 @@
+{
+  "name": "tharaa",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "client": "cd client && npm run dev",
+    "server": "cd server && npm start",
+    "install:all": "cd client && npm install && cd ../server && npm install"
+  }
+}
